@@ -1,0 +1,2 @@
+-keep,allowshrinking class kotlin.collections.CollectionsKt__IterablesKt
+-keep,allowshrinking class kotlin.collections.CollectionsKt__MutableCollectionsJVMKt
