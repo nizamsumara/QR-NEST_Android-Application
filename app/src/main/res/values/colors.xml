@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_midnight_navy">#101827</color>
+    <color name="brand_warm_ivory">#F5F1E9</color>
+    <color name="brand_champagne_gold">#C6A978</color>
+    <color name="brand_primary_text">#17191C</color>
+    <color name="brand_secondary_text">#777777</color>
+    <color name="brand_standard_border">#E9E5DC</color>
+    <color name="home_dark_icon_surface">#24FFFFFF</color>
+    <color name="home_dark_ripple">#26FFFFFF</color>
+    <color name="home_light_ripple">#14101827</color>
+    <color name="bottom_nav_press_ripple">#33C6A978</color>
+    <color name="form_validation_error">#B3261E</color>
+    <color name="form_validation_success">#006B50</color>
+    <color name="form_disabled_button">#6C7179</color>
+</resources>
