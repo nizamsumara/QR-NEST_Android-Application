@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QRNEST.Launch" parent="Theme.QRNEST.BrandedLaunch" />
+
+    <style name="Theme.QRNEST.BrandedLaunch" parent="Theme.QRNEST">
+        <item name="android:windowBackground">@color/brand_warm_ivory</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_warm_ivory</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

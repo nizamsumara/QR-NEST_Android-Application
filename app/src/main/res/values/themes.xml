@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.QRNEST" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.QRNEST" parent="Base.Theme.QRNEST" />
+
+    <style name="ThemeOverlay.QRNest.StaticBottomNavigation" parent="">
+        <item name="motionDurationMedium4">0</item>
+    </style>
+
+    <style name="Theme.QRNEST.Launch" parent="Theme.QRNEST">
+        <item name="android:windowBackground">@drawable/splash_starting_window</item>
+    </style>
+</resources>
