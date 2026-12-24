@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.nizamsumara.qrnest.features.generate.choose.QrTypeCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    android:stateListAnimator="@animator/qr_type_card_press"
+    app:cardBackgroundColor="@color/qr_type_card_surface"
+    app:cardCornerRadius="@dimen/qr_type_card_radius"
+    app:cardElevation="1dp"
+    app:rippleColor="@color/bottom_nav_press_ripple"
+    app:strokeColor="@color/brand_standard_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:minHeight="@dimen/qr_type_card_min_height"
+        android:orientation="vertical"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="12dp">
+
+        <ImageView
+            android:id="@+id/qr_type_icon"
+            android:layout_width="@dimen/qr_type_icon_size"
+            android:layout_height="@dimen/qr_type_icon_size"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/qr_type_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_600"
+            android:gravity="center"
+            android:textColor="@color/brand_midnight_navy"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</com.nizamsumara.qrnest.features.generate.choose.QrTypeCardView>
