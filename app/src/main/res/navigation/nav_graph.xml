@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splash_fragment">
+
+    <fragment
+        android:id="@+id/splash_fragment"
+        android:name="com.nizamsumara.qrnest.features.splash.SplashFragment"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/home_fragment"
+            app:exitAnim="@android:anim/fade_out"
+            app:popUpTo="@id/splash_fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/home_fragment"
+        android:name="com.nizamsumara.qrnest.features.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/choose_qr_type_fragment"
+        android:name="com.nizamsumara.qrnest.features.generate.choose.ChooseQrTypeFragment"
+        tools:layout="@layout/fragment_choose_qr_type">
+        <action
+            android:id="@+id/action_choose_qr_type_to_input_form"
+            app:destination="@id/input_form_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/input_form_fragment"
+        android:name="com.nizamsumara.qrnest.features.generate.input.InputFormFragment"
+        tools:layout="@layout/fragment_input_form">
+        <argument
+            android:name="qrType"
+            app:argType="com.nizamsumara.qrnest.data.models.QrType" />
+        <action
+            android:id="@+id/action_input_form_to_preview"
+            app:destination="@id/qr_preview_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/qr_preview_fragment"
+        android:name="com.nizamsumara.qrnest.features.generate.preview.QrPreviewFragment"
+        tools:layout="@layout/fragment_qr_preview">
+        <action
+            android:id="@+id/action_preview_to_design_studio"
+            app:destination="@id/design_studio_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/design_studio_fragment"
+        android:name="com.nizamsumara.qrnest.features.designstudio.DesignStudioFragment"
+        tools:layout="@layout/fragment_design_studio" />
+
+    <fragment
+        android:id="@+id/scanner_fragment"
+        android:name="com.nizamsumara.qrnest.features.scanner.ScannerFragment"
+        tools:layout="@layout/fragment_scanner">
+        <action android:id="@+id/action_scanner_to_result" app:destination="@id/scan_result_fragment" />
+        <action android:id="@+id/action_scanner_to_upi" app:destination="@id/upi_result_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scan_result_fragment"
+        android:name="com.nizamsumara.qrnest.features.result.ScanResultFragment"
+        tools:layout="@layout/fragment_scan_result" />
+    <fragment
+        android:id="@+id/upi_result_fragment"
+        android:name="com.nizamsumara.qrnest.features.upi.UpiResultFragment"
+        tools:layout="@layout/fragment_scan_result" />
+
+    <fragment
+        android:id="@+id/info_fragment"
+        android:name="com.nizamsumara.qrnest.features.info.InfoFragment"
+        tools:layout="@layout/fragment_info">
+        <action android:id="@+id/action_info_to_history" app:destination="@id/history_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/history_fragment"
+        android:name="com.nizamsumara.qrnest.features.history.HistoryFragment"
+        tools:layout="@layout/fragment_history">
+        <action android:id="@+id/action_history_to_details" app:destination="@id/history_details_fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/history_details_fragment"
+        android:name="com.nizamsumara.qrnest.features.history.SavedQrDetailsFragment"
+        tools:layout="@layout/fragment_history">
+        <argument android:name="historyId" app:argType="long" />
+        <action android:id="@+id/action_history_details_to_edit" app:destination="@id/history_edit_form" />
+    </fragment>
+    <fragment
+        android:id="@+id/history_edit_form"
+        android:name="com.nizamsumara.qrnest.features.generate.input.InputFormFragment">
+        <argument android:name="historyId" app:argType="long" />
+        <action android:id="@+id/action_history_edit_to_preview" app:destination="@id/history_edit_preview" />
+    </fragment>
+    <fragment
+        android:id="@+id/history_edit_preview"
+        android:name="com.nizamsumara.qrnest.features.generate.preview.QrPreviewFragment">
+        <argument android:name="historyEdit" app:argType="boolean" android:defaultValue="true" />
+        <action android:id="@+id/action_history_preview_to_studio" app:destination="@id/history_edit_studio" />
+    </fragment>
+    <fragment
+        android:id="@+id/history_edit_studio"
+        android:name="com.nizamsumara.qrnest.features.designstudio.DesignStudioFragment">
+        <argument android:name="historyEdit" app:argType="boolean" android:defaultValue="true" />
+    </fragment>
+</navigation>

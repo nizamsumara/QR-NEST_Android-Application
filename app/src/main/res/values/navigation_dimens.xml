@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="home_bottom_bar_height">64dp</dimen>
+    <dimen name="home_scan_button_raise">24dp</dimen>
+    <dimen name="home_scan_button_size">48dp</dimen>
+    <dimen name="home_leading_icon_size">24dp</dimen>
+</resources>

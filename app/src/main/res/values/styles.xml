@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.QRNest.BottomNavigation" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/manrope_500</item>
+        <item name="fontFamily">@font/manrope_500</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>

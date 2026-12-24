@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:defaultNavHost="true"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation_container"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navGraph="@navigation/nav_graph" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottom_navigation_container"
+        android:background="@color/brand_warm_ivory"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_navigation"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/home_bottom_bar_height"
+            android:layout_marginTop="@dimen/home_scan_button_raise"
+            android:background="@color/white"
+            app:elevation="0dp"
+            android:theme="@style/ThemeOverlay.QRNest.StaticBottomNavigation"
+            app:itemActiveIndicatorStyle="@null"
+            app:itemRippleColor="@null"
+            app:itemHorizontalTranslationEnabled="false"
+            app:itemIconTint="@color/bottom_nav_item_tint"
+            app:itemPaddingBottom="4dp"
+            app:itemPaddingTop="8dp"
+            app:itemTextAppearanceActive="@style/TextAppearance.QRNest.BottomNavigation"
+            app:itemTextAppearanceActiveBoldEnabled="false"
+            app:itemTextAppearanceInactive="@style/TextAppearance.QRNest.BottomNavigation"
+            app:itemTextColor="@color/bottom_nav_item_tint"
+            app:labelVisibilityMode="labeled"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:menu="@menu/bottom_navigation" />
+
+        <View
+            android:id="@+id/bottom_navigation_selection"
+            android:layout_width="5dp"
+            android:layout_height="5dp"
+            android:layout_marginBottom="3dp"
+            android:background="@drawable/home_icon_circle"
+            android:backgroundTint="@color/brand_champagne_gold"
+            android:importantForAccessibility="no"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="@id/bottom_navigation"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/raised_scan_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/nav_scan"
+            android:importantForAccessibility="no"
+            app:backgroundTint="@color/brand_midnight_navy"
+            app:elevation="4dp"
+            app:fabCustomSize="@dimen/home_scan_button_size"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:maxImageSize="@dimen/home_leading_icon_size"
+            app:hoveredFocusedTranslationZ="0dp"
+            app:pressedTranslationZ="0dp"
+            app:rippleColor="@android:color/transparent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.MaterialComponents.FloatingActionButton"
+            app:srcCompat="@drawable/ic_nav_scan"
+            app:tint="@color/brand_champagne_gold" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
