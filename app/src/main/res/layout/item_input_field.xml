@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:gravity="top"
+    android:orientation="horizontal"
+    android:saveEnabled="false">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/input_field_layout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:saveEnabled="false"
+        app:boxBackgroundColor="@color/white"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusBottomEnd="@dimen/form_field_radius"
+        app:boxCornerRadiusBottomStart="@dimen/form_field_radius"
+        app:boxCornerRadiusTopEnd="@dimen/form_field_radius"
+        app:boxCornerRadiusTopStart="@dimen/form_field_radius"
+        app:boxStrokeColor="@color/form_input_stroke"
+        app:boxStrokeErrorColor="@color/form_validation_error"
+        app:endIconTint="@color/brand_midnight_navy"
+        app:errorTextColor="@color/form_validation_error"
+        app:hintTextColor="@color/brand_midnight_navy"
+        app:placeholderTextColor="@color/brand_secondary_text"
+        app:startIconTint="@color/brand_secondary_text">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_field_edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/manrope_400"
+            android:inputType="text"
+            android:saveEnabled="false"
+            android:textColor="@color/brand_primary_text"
+            android:textSize="16sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/input_field_paste"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/manrope_600"
+        android:minWidth="0dp"
+        android:text="@string/form_paste"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:backgroundTint="@color/brand_midnight_navy"
+        app:cornerRadius="@dimen/form_field_radius" />
+</LinearLayout>

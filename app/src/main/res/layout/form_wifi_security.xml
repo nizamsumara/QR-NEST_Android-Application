@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/manrope_600"
+        android:text="@string/form_wifi_security"
+        android:textColor="@color/brand_primary_text"
+        android:textSize="14sp" />
+
+    <RadioGroup
+        android:id="@+id/input_form_wifi_security"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:saveEnabled="false">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/input_form_wifi_open"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/manrope_400"
+            android:minHeight="48dp"
+            android:saveEnabled="false"
+            android:text="@string/form_wifi_open"
+            android:textColor="@color/brand_primary_text"
+            app:buttonTint="@color/brand_midnight_navy" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/input_form_wifi_wpa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/manrope_400"
+            android:minHeight="48dp"
+            android:saveEnabled="false"
+            android:text="@string/form_wifi_wpa"
+            android:textColor="@color/brand_primary_text"
+            app:buttonTint="@color/brand_midnight_navy" />
+    </RadioGroup>
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/input_form_wifi_hidden"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/manrope_400"
+        android:minHeight="48dp"
+        android:saveEnabled="false"
+        android:text="@string/form_wifi_hidden"
+        android:textColor="@color/brand_primary_text"
+        app:buttonTint="@color/brand_midnight_navy" />
+</LinearLayout>
