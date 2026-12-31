@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/info_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="30dp"
+        android:paddingBottom="24dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/qr_nest_splash_logo"
+                app:shapeAppearanceOverlay="@style/InfoLogoShape" />
+            <TextView
+                style="@style/InfoBrandHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/splash_brand_name"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:textSize="22sp"
+                android:fontFamily="@font/manrope_700" />
+            <TextView
+                style="@style/InfoKicker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/splash_tagline"
+                android:gravity="center"
+                android:layout_marginTop="4dp"
+                android:letterSpacing="0.14" />
+            <TextView
+                style="@style/InfoRowTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/info_brand_version"
+                android:layout_marginTop="13dp"
+                android:background="@drawable/preview_type_badge"
+                android:backgroundTint="@color/brand_champagne_gold"
+                android:gravity="center"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="6dp"
+                android:textSize="12sp" />
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="25dp"
+            android:background="@color/brand_standard_border"
+            android:alpha="0.4"
+            android:importantForAccessibility="no" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/InfoCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/info_created_history"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:rippleColor="@color/brand_champagne_gold">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="16dp">
+                <ImageView
+                    style="@style/InfoRowIcon"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:importantForAccessibility="no"
+                    app:srcCompat="@drawable/ic_info_history"
+                    android:backgroundTint="@color/brand_midnight_navy"
+                    app:tint="@color/brand_champagne_gold" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:layout_marginStart="14dp">
+                    <TextView
+                        style="@style/InfoRowTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/history_title" />
+                    <TextView
+                        style="@style/InfoRowCopy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/info_history_description"
+                        android:layout_marginTop="3dp" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="12dp"
+                    android:importantForAccessibility="no"
+                    app:srcCompat="@drawable/ic_info_chevron"
+                    app:tint="@color/brand_secondary_text" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            style="@style/InfoSectionKicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/info_about"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginStart="4dp"
+            android:textAllCaps="true" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/InfoCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="top"
+                android:padding="16dp">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/qr_nest_splash_logo"
+                    app:shapeAppearanceOverlay="@style/InfoLogoShape" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:layout_marginStart="14dp">
+                    <TextView
+                        style="@style/InfoRowTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/splash_brand_name" />
+                    <TextView
+                        style="@style/InfoRowCopy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/info_description"
+                        android:layout_marginTop="3dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            style="@style/InfoSectionKicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/info_features"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginStart="4dp"
+            android:textAllCaps="true" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/InfoCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top"
+                    android:padding="16dp">
+                    <ImageView
+                        style="@style/InfoRowIcon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_nav_generate" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp">
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_create_title" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_feature_create"
+                            android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/brand_standard_border"
+                    android:alpha="0.5"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top"
+                    android:padding="16dp">
+                    <ImageView
+                        style="@style/InfoRowIcon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_studio_colors" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp">
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_customize_title" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_feature_customize"
+                            android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/brand_standard_border"
+                    android:alpha="0.5"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top"
+                    android:padding="16dp">
+                    <ImageView
+                        style="@style/InfoRowIcon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_nav_scan" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp">
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_scan_title" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_feature_scan"
+                            android:layout_marginTop="3dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            style="@style/InfoSectionKicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/info_support_privacy"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginStart="4dp"
+            android:textAllCaps="true" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/InfoCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top"
+                    android:padding="16dp">
+                    <ImageView
+                        style="@style/InfoRowIcon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_qr_type_text" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp">
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_quick_guide" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_guide_steps"
+                            android:layout_marginTop="3dp" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_guide_scan"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/brand_standard_border"
+                    android:alpha="0.5"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top"
+                    android:padding="16dp">
+                    <ImageView
+                        style="@style/InfoRowIcon"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_nav_info" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp">
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_privacy" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_privacy_description"
+                            android:layout_marginTop="3dp" />
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_policy_unavailable"
+                            android:id="@+id/info_policy_availability"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView
+            style="@style/InfoCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/info_developer_card"
+            android:layout_marginTop="24dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/info_developer_photo"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:importantForAccessibility="no"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/developer_profile"
+                        app:shapeAppearanceOverlay="@style/DeveloperProfilePhotoShape" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="16dp">
+                        <TextView
+                            style="@style/InfoRowCopy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/info_developer_label" />
+                        <TextView
+                            style="@style/InfoRowTitle"
+                            android:id="@+id/info_developer_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="@string/info_developer_name"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/brand_standard_border"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:id="@+id/info_developer_linkedin"
+                    style="@style/DeveloperProfileLinkRow"
+                    android:contentDescription="@string/info_developer_linkedin"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        style="@style/DeveloperProfileLinkIcon"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_info_linkedin" />
+                    <TextView
+                        style="@style/DeveloperProfileLinkLabel"
+                        android:importantForAccessibility="no"
+                        android:text="@string/info_developer_linkedin" />
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/brand_standard_border"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:id="@+id/info_developer_github"
+                    style="@style/DeveloperProfileLinkRow"
+                    android:contentDescription="@string/info_developer_github"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        style="@style/DeveloperProfileLinkIcon"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_info_github" />
+                    <TextView
+                        style="@style/DeveloperProfileLinkLabel"
+                        android:importantForAccessibility="no"
+                        android:text="@string/info_developer_github" />
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/brand_standard_border"
+                    android:importantForAccessibility="no" />
+                <LinearLayout
+                    android:id="@+id/info_developer_email"
+                    style="@style/DeveloperProfileLinkRow"
+                    android:contentDescription="@string/info_developer_email"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        style="@style/DeveloperProfileLinkIcon"
+                        android:importantForAccessibility="no"
+                        app:srcCompat="@drawable/ic_qr_type_email"
+                        app:tint="@color/brand_midnight_navy" />
+                    <TextView
+                        style="@style/DeveloperProfileLinkLabel"
+                        android:importantForAccessibility="no"
+                        android:text="@string/info_developer_email" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="24dp">
+            <TextView
+                style="@style/InfoRowCopy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/info_app_version"
+                android:gravity="center"
+                android:layout_marginTop="4dp" />
+            <TextView
+                style="@style/InfoRowCopy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/info_copyright"
+                android:id="@+id/info_copyright"
+                android:gravity="center"
+                android:layout_marginTop="4dp"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
