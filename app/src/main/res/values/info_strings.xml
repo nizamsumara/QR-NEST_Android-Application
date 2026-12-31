@@ -1,0 +1,28 @@
+<resources>
+    <string name="info_about">About QR Nest</string>
+    <string name="info_description">QR Nest is an easy-to-use app to create, customize and scan QR codes — all in one place.</string>
+    <string name="info_developer_label">Developed by</string>
+    <string name="info_developer_name">Nizam Sumara</string>
+    <string name="info_developer_linkedin">LinkedIn</string>
+    <string name="info_developer_github">GitHub</string>
+    <string name="info_developer_email">Email</string>
+    <string name="info_external_app_unavailable">No compatible app is available to open this link.</string>
+    <string name="info_history_description">Access your recently created QR codes.</string>
+    <string name="info_features">Features</string>
+    <string name="info_create_title">QR Code Generation</string>
+    <string name="info_customize_title">QR Code Customization</string>
+    <string name="info_scan_title">QR Code Scanning</string>
+    <string name="info_feature_create">Create codes for links, text, Wi-Fi, and contacts in seconds.</string>
+    <string name="info_feature_customize">Style colors, shapes, and frames to match your brand.</string>
+    <string name="info_feature_scan">Scan QR codes with your camera or from your gallery.</string>
+    <string name="info_support_privacy">Support &amp; Privacy</string>
+    <string name="info_quick_guide">Quick Guide</string>
+    <string name="info_guide_steps">1. Choose a QR type.\n2. Enter your information.\n3. Customize your QR design.\n4. Download or share your QR code.</string>
+    <string name="info_guide_scan">To scan, open Scan and point your camera at a QR code.</string>
+    <string name="info_privacy">Privacy &amp; Security</string>
+    <string name="info_privacy_description">Your QR creation and scanning are designed to work on your device. QR Nest does not require an account or cloud storage.</string>
+    <string name="info_policy_unavailable">No privacy policy is currently available in the app.</string>
+    <string name="info_version">Version %1$s</string>
+    <string name="info_version_unavailable">Version unavailable</string>
+    <string name="info_copyright">© 2026 QR Nest. All rights reserved.</string>
+</resources>

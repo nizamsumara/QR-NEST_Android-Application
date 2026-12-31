@@ -1,0 +1,90 @@
+<resources>
+    <style name="InfoCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/brand_standard_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="InfoSectionTitle" parent="InfoSectionTitleTypography" />
+
+    <style name="InfoSectionTitleTypography">
+        <item name="android:fontFamily">@font/manrope_700</item>
+        <item name="android:textColor">@color/brand_midnight_navy</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <style name="InfoBody">
+        <item name="android:fontFamily">@font/manrope_500</item>
+        <item name="android:textColor">@color/brand_midnight_navy</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="InfoCaption">
+        <item name="android:fontFamily">@font/manrope_600</item>
+        <item name="android:textColor">@color/brand_midnight_navy</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="InfoKicker" parent="InfoCaption">
+        <item name="android:fontFamily">@font/manrope_700</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/brand_secondary_text</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="InfoRowTitle" parent="InfoBody">
+        <item name="android:fontFamily">@font/manrope_700</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="InfoRowCopy" parent="InfoBody">
+        <item name="android:lineSpacingExtra">2dp</item>
+        <item name="android:textColor">@color/brand_secondary_text</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="InfoRowIcon">
+        <item name="android:background">@drawable/preview_type_badge</item>
+        <item name="android:padding">9dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/brand_champagne_gold</item>
+    </style>
+
+    <style name="InfoLogoShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">26%</item>
+    </style>
+
+    <style name="DeveloperProfilePhotoShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="DeveloperProfileLinkRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:paddingHorizontal">8dp</item>
+    </style>
+
+    <style name="DeveloperProfileLinkIcon">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/brand_champagne_gold</item>
+    </style>
+
+    <style name="DeveloperProfileLinkLabel" parent="InfoRowTitle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:fontFamily">@font/manrope_600</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>
