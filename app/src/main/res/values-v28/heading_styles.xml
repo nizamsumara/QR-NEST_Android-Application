@@ -1,0 +1,11 @@
+<resources>
+    <style name="QrNestHeading">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+    <style name="InfoBrandHeading" parent="InfoRowTitle">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+    <style name="InfoSectionKicker" parent="InfoKicker">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+</resources>

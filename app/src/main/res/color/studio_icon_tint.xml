@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="@color/brand_secondary_text" android:alpha="0.48" />
+    <item android:color="@color/brand_midnight_navy" />
+</selector>

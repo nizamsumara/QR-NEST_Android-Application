@@ -1,0 +1,5 @@
+<resources>
+    <style name="QrNestHeading" />
+    <style name="InfoBrandHeading" parent="InfoRowTitle" />
+    <style name="InfoSectionKicker" parent="InfoKicker" />
+</resources>
