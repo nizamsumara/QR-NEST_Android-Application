@@ -1,0 +1,31 @@
+<resources>
+    <string name="scanner_instruction">Position the QR code within the frame.</string>
+    <string name="scanner_switch">Switch camera</string>
+    <string name="scanner_flash_off">Flashlight off</string>
+    <string name="scanner_flash_on">Flashlight on</string>
+    <string name="scanner_flash_unavailable">Flashlight unavailable</string>
+    <string name="scanner_gallery">Import photo</string>
+    <string name="scanner_gallery_unavailable">The photo picker is unavailable.</string>
+    <string name="scanner_permission_explanation">Allow camera access to scan live. You can also import a photo.</string>
+    <string name="scanner_permission_settings">Camera access is off. To scan live, allow camera access in Settings.</string>
+    <string name="scanner_grant_permission">Allow camera access</string>
+    <string name="scanner_open_settings">Open Settings</string>
+    <string name="scanner_unavailable">The camera is unavailable. You can still import a photo.</string>
+    <string name="scanner_no_qr">No QR code was found in this image.</string>
+    <string name="scanner_unreadable">Could not read this image. Try selecting another photo.</string>
+    <string name="scan_result_title">Scan Result</string>
+    <string name="scan_result_upi">UPI Result</string>
+    <string name="scan_result_unavailable">Scan result unavailable</string>
+    <string name="scan_result_rescan">Go back to Scanner to scan the code again.</string>
+    <string name="scan_result_payment_details">Payment details</string>
+    <string name="scan_result_unsupported">Unsupported QR content</string>
+    <string name="scan_result_field">%1$s: %2$s</string>
+    <string name="scan_upi_payee">Payee</string>
+    <string name="scan_upi_id">UPI ID</string>
+    <string name="scan_upi_amount">Amount</string>
+    <string name="scan_upi_currency">Currency</string>
+    <string name="scan_upi_reference">Transaction reference</string>
+    <string name="scan_upi_no_details">No payment details were provided in this QR code.</string>
+    <string name="scan_network">Network</string>
+    <string name="scan_security">Security</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <!-- Use the preview card's aspect ratio when there is enough vertical room. -->
+    <dimen name="scanner_preview_height">0dp</dimen>
+    <dimen name="scanner_frame_width">0dp</dimen>
+    <string name="scanner_preview_aspect_ratio" translatable="false">H,4:5</string>
+</resources>
